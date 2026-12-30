@@ -1,0 +1,4 @@
+# Bloquer l'accès direct aux fichiers agent (exécutés par include uniquement)
+<Files "*.php">
+    Require all denied
+</Files>
